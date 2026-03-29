@@ -86,9 +86,9 @@ export default function LandingPage() {
           title: "Creative Direction",          description: "Premium visual identity and campaign content design to establish authority in saturated markets.",          icon: Palette,
           mediaItems: [
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/graphic-design-mockups-for-premium-socia-1774760642448-410e50bb.jpg",              imageAlt: "Creative Visuals"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/graphic-design-mockups-for-premium-socia-1774760642448-410e50bb.jpg?_wi=1",              imageAlt: "Creative Visuals"},
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/abstract-visualization-of-viral-social-c-1774760641227-fda00bd6.png",              imageAlt: "Campaign Motion"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/abstract-visualization-of-viral-social-c-1774760641227-fda00bd6.png?_wi=1",              imageAlt: "Campaign Motion"},
           ]
         },
         {
@@ -104,9 +104,9 @@ export default function LandingPage() {
           title: "Global Influence",          description: "Scale your brand visibility globally with influencer management and high-reach community engagement.",          icon: Globe,
           mediaItems: [
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/abstract-visualization-of-viral-social-c-1774760641227-fda00bd6.png",              imageAlt: "Global Growth"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/abstract-visualization-of-viral-social-c-1774760641227-fda00bd6.png?_wi=2",              imageAlt: "Global Growth"},
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/graphic-design-mockups-for-premium-socia-1774760642448-410e50bb.jpg",              imageAlt: "Audience Reach"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/graphic-design-mockups-for-premium-socia-1774760642448-410e50bb.jpg?_wi=2",              imageAlt: "Audience Reach"},
           ]
         },
       ]}
@@ -138,11 +138,11 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       testimonials={[
-        { id: "t1", name: "Elena Rodriguez", handle: "@elenarodriguez", testimonial: "Vantage transformed our luxury brand visibility overnight. The strategy was precise, creative, and delivered results beyond our targets.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/high-end-corporate-headshot-of-a-female--1774760641977-605bedae.png" },
+        { id: "t1", name: "Elena Rodriguez", handle: "@elenarodriguez", testimonial: "Vantage transformed our luxury brand visibility overnight. The strategy was precise, creative, and delivered results beyond our targets.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/high-end-corporate-headshot-of-a-female--1774760641977-605bedae.png?_wi=1" },
         { id: "t2", name: "Marcus Thorne", handle: "@marcusthorne", testimonial: "Their approach to social growth is unparalleled. We haven't just increased metrics; we've established our brand's voice in the industry.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/high-end-corporate-headshot-of-a-male-bu-1774760641896-a5f9d2a3.png" },
         { id: "t3", name: "Sarah Jenkins", handle: "@sjenkins", testimonial: "A highly professional team that understands premium market dynamics. The collaboration was seamless and the impact substantial.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/high-end-corporate-headshot-of-a-female--1774760640927-2878729a.png" },
         { id: "t4", name: "David Wu", handle: "@dwu_design", testimonial: "The best social agency we've worked with. Their creative direction perfectly aligned with our vision for a premium global launch.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/high-end-corporate-headshot-of-a-male-cr-1774760641626-54f9020d.png" },
-        { id: "t5", name: "Sofia Vance", handle: "@sofiavance", testimonial: "Vantage provided the most insightful growth strategy we have ever implemented. Their team truly understands the nuance of modern luxury marketing.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/high-end-corporate-headshot-of-a-female--1774760641977-605bedae.png" },
+        { id: "t5", name: "Sofia Vance", handle: "@sofiavance", testimonial: "Vantage provided the most insightful growth strategy we have ever implemented. Their team truly understands the nuance of modern luxury marketing.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/high-end-corporate-headshot-of-a-female--1774760641977-605bedae.png?_wi=2" },
       ]}
       showRating={true}
       title="Client Success"
