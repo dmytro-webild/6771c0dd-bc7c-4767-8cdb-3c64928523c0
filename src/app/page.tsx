@@ -75,17 +75,17 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "c1",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/a-high-end-editorial-photography-style-h-1774760644203-5d54fa6d.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/a-high-end-editorial-photography-style-h-1774760644203-5d54fa6d.png?_wi=1",
           imageAlt: "Luxury Branding",
         },
         {
           id: "c2",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/a-modern-creative-agency-office-interior-1774760641930-61cbd1bb.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/a-modern-creative-agency-office-interior-1774760641930-61cbd1bb.png?_wi=1",
           imageAlt: "Collaborative Office",
         },
         {
           id: "c3",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/conceptual-visualization-of-social-media-1774760641474-841d7fb2.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/conceptual-visualization-of-social-media-1774760641474-841d7fb2.png?_wi=1",
           imageAlt: "Data Visualization",
         },
         {
@@ -144,15 +144,15 @@ export default function LandingPage() {
           icon: Palette,
           mediaItems: [
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/graphic-design-mockups-for-premium-socia-1774760642448-410e50bb.jpg",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/graphic-design-mockups-for-premium-socia-1774760642448-410e50bb.jpg?_wi=1",
               imageAlt: "Creative Visuals",
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/abstract-visualization-of-viral-social-c-1774760641227-fda00bd6.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/abstract-visualization-of-viral-social-c-1774760641227-fda00bd6.png?_wi=1",
               imageAlt: "Campaign Motion",
             },
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/a-high-end-editorial-photography-style-h-1774760644203-5d54fa6d.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/a-high-end-editorial-photography-style-h-1774760644203-5d54fa6d.png?_wi=2",
           imageAlt: "A high-end editorial photography style hero scene for a premium social media agency. Clean, sophisti",
         },
         {
@@ -169,7 +169,7 @@ export default function LandingPage() {
               imageAlt: "Creative Collaboration",
             },
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/a-modern-creative-agency-office-interior-1774760641930-61cbd1bb.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/a-modern-creative-agency-office-interior-1774760641930-61cbd1bb.png?_wi=2",
           imageAlt: "A modern creative agency office interior with abstract geometric light patterns. Professional aesthe",
         },
         {
@@ -178,15 +178,15 @@ export default function LandingPage() {
           icon: Globe,
           mediaItems: [
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/abstract-visualization-of-viral-social-c-1774760641227-fda00bd6.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/abstract-visualization-of-viral-social-c-1774760641227-fda00bd6.png?_wi=2",
               imageAlt: "Global Growth",
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/graphic-design-mockups-for-premium-socia-1774760642448-410e50bb.jpg",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/graphic-design-mockups-for-premium-socia-1774760642448-410e50bb.jpg?_wi=2",
               imageAlt: "Audience Reach",
             },
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/conceptual-visualization-of-social-media-1774760641474-841d7fb2.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/conceptual-visualization-of-social-media-1774760641474-841d7fb2.png?_wi=2",
           imageAlt: "Conceptual visualization of social media data growth, using elegant, glowing data particles in a 3d ",
         },
       ]}
@@ -248,7 +248,7 @@ export default function LandingPage() {
           handle: "@elenarodriguez",
           testimonial: "Vantage transformed our luxury brand visibility overnight. The strategy was precise, creative, and delivered results beyond our targets.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/high-end-corporate-headshot-of-a-female--1774760641977-605bedae.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/high-end-corporate-headshot-of-a-female--1774760641977-605bedae.png?_wi=1",
         },
         {
           id: "t2",
@@ -280,7 +280,7 @@ export default function LandingPage() {
           handle: "@sofiavance",
           testimonial: "Vantage provided the most insightful growth strategy we have ever implemented. Their team truly understands the nuance of modern luxury marketing.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/high-end-corporate-headshot-of-a-female--1774760641977-605bedae.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BbbEGu3PS5Yiey1kglXyTNIyh7/high-end-corporate-headshot-of-a-female--1774760641977-605bedae.png?_wi=2",
         },
       ]}
       showRating={true}
